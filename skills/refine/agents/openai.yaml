@@ -1,0 +1,3 @@
+interface:
+  display_name: "Refine"
+  short_description: "Refine a plan one topic at a time"
